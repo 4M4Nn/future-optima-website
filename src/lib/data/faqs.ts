@@ -461,4 +461,29 @@ export const generalFaqs: FaqItem[] = [
     answer:
       "The curriculum is aligned with AWS Certified Cloud Practitioner, AWS Certified Solutions Architect Associate, and Azure Fundamentals (AZ-900). These are the most widely recognised cloud certifications by Indian employers. By the end of the 6-month programme at Future Optima, you will have covered the material required for both AWS and Azure certifications and can appear for them directly.",
   },
+  {
+    question: "What short-term IT courses does Future Optima offer in Kochi?",
+    answer:
+      "Four short-term certifications: AI Website Development (2 weeks), Certified Penetration Testing (1 month), Web Bug Hunter (1 month) and Certified Ethical Hacking (2 months). All run in classroom (Kochi) and live online modes and are open to Plus Two students and graduates. For a first full-time developer, data or AI job with no prior background, a 4- to 12-month course is usually the better choice.",
+  },
+  {
+    question: "Can students outside Kochi, such as in Kottayam, Alappuzha, Kozhikode or Malappuram, take Future Optima courses?",
+    answer:
+      "Yes. Almost every course runs a live online batch with the same curriculum, mentors and placement support as the Kochi classroom batch. The only classroom-only course is AI Robotics & Edge AI Engineering, which needs hands-on hardware lab access in Kochi.",
+  },
+  {
+    question: "Do online students get the same placement support as classroom students?",
+    answer:
+      "Yes. Online students receive the same resume and LinkedIn building, mock interviews, portfolio review and referrals to 200+ hiring partners. Most fresher offers are for Kochi-based roles, so online students should be ready to attend interviews in Kochi or relocate when hired.",
+  },
+  {
+    question: "How should I prepare for my first IT job interview as a fresher?",
+    answer:
+      "Revise the fundamentals of your stack, practise explaining each project on your resume out loud (what you built, why you chose each tool, the hardest bug, what you would improve), keep live or GitHub links ready and do a few mock interviews first. Every Future Optima course includes mock technical interviews and resume building for exactly this reason.",
+  },
+  {
+    question: "What should an IT fresher's resume include?",
+    answer:
+      "One page, with two or three real projects placed above education, each showing what it does, the tech stack, what you personally built and a live or GitHub link. Add a short summary naming the role you want, a skills list limited to things you can be questioned on, your certifications, and links to GitHub and LinkedIn.",
+  },
 ];
