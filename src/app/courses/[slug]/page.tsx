@@ -5,7 +5,10 @@ import { notFound } from "next/navigation";
 import {
   ArrowRight,
   BadgeCheck,
+  CalendarDays,
+  CheckCircle2,
   Clock,
+  FolderGit2,
   GraduationCap,
   Layers,
   Phone,
@@ -23,6 +26,8 @@ import {
 } from "@/components/ui/accordion";
 import Reveal from "@/components/motion/Reveal";
 import WhatsAppQuickLink from "@/components/layout/WhatsAppQuickLink";
+import ContactForm from "@/components/contact/ContactForm";
+import { formatInr, withoutBrandSuffix } from "@/lib/utils";
 import { courses, getCourseBySlug } from "@/lib/data/courses";
 import { courseImages } from "@/lib/data/images";
 import { blogPosts } from "@/lib/data/blog";
@@ -43,7 +48,7 @@ export async function generateMetadata({
   if (!course) return {};
 
   return {
-    title: course.metaTitle,
+    title: withoutBrandSuffix(course.metaTitle),
     description: course.metaDescription,
     keywords: course.keywords,
     alternates: { canonical: `/courses/${course.slug}` },
@@ -181,13 +186,18 @@ export default async function CoursePage({
               <span className="flex items-center gap-2">
                 <GraduationCap className="h-4 w-4 text-amber-500" /> {course.level}
               </span>
+              {course.schedule ? (
+                <span className="flex items-center gap-2">
+                  <CalendarDays className="h-4 w-4 text-amber-500" /> {course.schedule}
+                </span>
+              ) : null}
             </div>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Button asChild size="lg" className="bg-amber-500 text-navy-950 hover:bg-amber-400">
-                <Link href="/contact">
+                <a href="#enquire">
                   Enroll / Get Fee Details <ArrowRight className="ml-1 h-4 w-4" />
-                </Link>
+                </a>
               </Button>
               <Button
                 asChild
@@ -209,6 +219,41 @@ export default async function CoursePage({
           </Reveal>
         </div>
       </section>
+
+      {course.feeDisplay ? (
+        <section className="border-b border-border-soft bg-navy-50">
+          <div className="mx-auto grid max-w-5xl gap-4 px-4 py-8 sm:grid-cols-3 sm:px-6 lg:px-8">
+            <div className="rounded-2xl bg-white p-5 shadow-sm">
+              <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">Programme Fee</p>
+              <p className="mt-1 font-heading text-3xl font-extrabold text-navy-900">
+                {formatInr(course.feeDisplay.current)}
+              </p>
+              <p className="mt-1 text-sm text-muted-foreground">
+                Regular fee <span className="line-through">{formatInr(course.feeDisplay.original)}</span>
+              </p>
+            </div>
+            <div className="rounded-2xl border-2 border-green-600 bg-white p-5 shadow-sm">
+              <p className="text-xs font-semibold uppercase tracking-wide text-green-700">Introductory Fee</p>
+              <p className="mt-1 font-heading text-3xl font-extrabold text-green-700">
+                {formatInr(course.feeDisplay.introductory)}
+              </p>
+              <p className="mt-1 text-sm text-muted-foreground">For the launch batch — call to confirm</p>
+            </div>
+            <div className="flex flex-col justify-center gap-3 rounded-2xl bg-navy-900 p-5 text-white">
+              <p className="text-sm text-white/80">Book your seat or ask about the next batch date</p>
+              <a
+                href="#enquire"
+                className="inline-flex items-center justify-center rounded-md bg-amber-500 px-4 py-2.5 text-sm font-semibold text-navy-950 hover:bg-amber-400"
+              >
+                Enquire Now <ArrowRight className="ml-1 h-4 w-4" />
+              </a>
+              <a href={`tel:${siteConfig.primaryPhone}`} className="text-center text-sm font-semibold text-amber-400">
+                <Phone className="mr-1 inline h-4 w-4" /> {siteConfig.primaryPhone}
+              </a>
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       <section className="mx-auto max-w-5xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
         <Reveal>
@@ -259,6 +304,41 @@ export default async function CoursePage({
             ))}
           </Accordion>
         </Reveal>
+
+        {course.projects || course.idealFor ? (
+          <Reveal delay={0.18}>
+            <div className="mt-14 grid gap-8 sm:grid-cols-2">
+              {course.projects ? (
+                <div>
+                  <h3 className="flex items-center gap-2 font-heading text-lg font-bold text-navy-900">
+                    <FolderGit2 className="h-5 w-5 text-amber-500" /> Projects You Will Build &amp; Deploy
+                  </h3>
+                  <ul className="mt-3 space-y-2">
+                    {course.projects.map((p) => (
+                      <li key={p} className="flex items-start gap-2 rounded-lg bg-navy-50 px-3 py-2 text-sm text-navy-800">
+                        <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-500" />
+                        {p}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
+              {course.idealFor ? (
+                <div>
+                  <h3 className="font-heading text-lg font-bold text-navy-900">Choose This Course If…</h3>
+                  <ul className="mt-3 space-y-2">
+                    {course.idealFor.map((p) => (
+                      <li key={p} className="flex items-start gap-2 text-sm text-navy-800">
+                        <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-green-600" />
+                        {p}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
+            </div>
+          </Reveal>
+        ) : null}
 
         <Reveal delay={0.2}>
           <div className="mt-14 grid gap-8 sm:grid-cols-2">
@@ -311,6 +391,23 @@ export default async function CoursePage({
             ))}
           </Accordion>
         </Reveal>
+      </section>
+
+      <section id="enquire" className="scroll-mt-24 bg-navy-950 py-14 text-white sm:py-16">
+        <div className="mx-auto grid max-w-5xl gap-8 px-4 sm:px-6 lg:grid-cols-2 lg:items-center lg:px-8">
+          <div>
+            <h2 className="font-heading text-2xl font-extrabold sm:text-3xl">
+              Enquire about <span className="text-gradient-amber">{course.shortName}</span>
+            </h2>
+            <p className="mt-3 text-white/70">
+              Ask about fees, the next batch start date and eligibility. Send the form and WhatsApp opens
+              with your enquiry ready to send. Or call us on {siteConfig.primaryPhone}.
+            </p>
+          </div>
+          <div className="rounded-2xl bg-white p-6 text-navy-900">
+            <ContactForm defaultCourse={course.shortName} />
+          </div>
+        </div>
       </section>
 
       {guides.length > 0 ? (

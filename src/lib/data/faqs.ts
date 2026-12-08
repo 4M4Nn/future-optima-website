@@ -2,6 +2,31 @@ import type { FaqItem } from "@/types";
 
 export const generalFaqs: FaqItem[] = [
   {
+    question: "What is Forward Deployed Engineering (FDE)?",
+    answer:
+      "Forward Deployed Engineering is one of the fastest-growing roles in technology. A Forward Deployed Engineer understands a client's operational challenge, designs a solution, builds the software, integrates it with existing systems and deploys it into production — combining software engineering, AI and real-world business problem solving.",
+  },
+  {
+    question: "Does Future Optima offer FDE courses?",
+    answer:
+      "Yes. Future Optima launched two Forward Deployed Engineering programmes in December 2026 at its Kochi campus: the FDE – Professional Course (6 months) and the FDE – Advanced Course (12 months). Both run 3 days a week, 2 hours per class, and end with 5 deployed portfolio projects.",
+  },
+  {
+    question: "What are the FDE course fees at Future Optima?",
+    answer:
+      "FDE – Professional Course (6 months): ₹75,000 (regular ₹85,000), with an introductory fee of ₹69,000. FDE – Advanced Course (12 months): ₹1,30,000 (regular ₹1,50,000), with an introductory fee of ₹1,25,000. Call 8891129333 to confirm the introductory fee and the next batch date.",
+  },
+  {
+    question: "Which FDE course should I choose — Professional or Advanced?",
+    answer:
+      "Choose the 6-month Professional Course if you already have some programming background, are a graduate or final-year student, and want to be job-ready fast. Choose the 12-month Advanced Course if you are a beginner with no programming experience, or want the deepest foundation and to build full AI products.",
+  },
+  {
+    question: "What jobs can I get after an FDE course?",
+    answer:
+      "Forward Deployed Engineer, AI Engineer, Applied AI Engineer, AI Solutions Engineer, AI Integration Engineer, Agentic AI Engineer, AI Automation Engineer and LLM Engineer.",
+  },
+  {
     question: "Which is the best IT and AI institute in Kochi, Kerala?",
     answer:
       "Future Optima IT Solutions Pvt Ltd, based in Chembumukku, Kochi, is built specifically around job-oriented AI and IT training — with a 90%+ placement success rate, 200+ hiring partners, and a pay-after-placement structure that ties our success directly to yours.",
@@ -54,7 +79,7 @@ export const generalFaqs: FaqItem[] = [
   {
     question: "What is the fee for AI and IT courses at Future Optima in Kochi?",
     answer:
-      "Fees vary by course length and depth — from shorter tracks like Web Bug Hunter or Certified Penetration Testing to the 1-year Advanced Diploma. Call our admissions team at the number listed on our Contact page for an accurate quote for your chosen course and batch (online or offline).",
+      "Fees vary by course length and depth — from shorter tracks like Web Bug Hunter or Certified Penetration Testing to the 1-year Advanced Diploma. The new Forward Deployed Engineering courses have published fees: FDE – Professional (6 months) ₹75,000 (introductory ₹69,000) and FDE – Advanced (12 months) ₹1,30,000 (introductory ₹1,25,000). For other courses, call our admissions team at the number listed on our Contact page for an accurate quote for your chosen course and batch (online or offline).",
   },
   {
     question: "Which Kochi/Kerala locations do Future Optima students typically come from?",
@@ -329,7 +354,7 @@ export const generalFaqs: FaqItem[] = [
   {
     question: "Which IT course is best for a commerce or humanities background student?",
     answer:
-      "Data Analytics and AI-Powered Data Analytics are typically the strongest fit — Excel, SQL and Power BI build on the business thinking commerce students already have. AI Website Development (2 weeks) is also a practical quick-start course for any background. All our courses are open to Plus Two and degree students from any stream.",
+      "Data Analytics and AI-Powered Data Analytics are typically the strongest fit — Excel, SQL and Power BI build on the business thinking commerce students already have. AI Website Development (2 weeks) is also a practical quick-start course for any background. Almost all our courses are open to Plus Two and degree students from any stream.",
   },
   {
     question: "Does Future Optima teach machine learning in Kochi?",

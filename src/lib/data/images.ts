@@ -28,6 +28,8 @@ export const courseImages: Record<string, string> = {
   "certified-soc-analyst": unsplash("photo-1544197150-b99a580bb7a8"),
   "web-bug-hunter": unsplash("photo-1614064548237-096f735f344f"),
   "cloud-computing-devops-with-ai": unsplash("photo-1451187580459-43490279c0fa"),
+  "fde-professional-forward-deployed-engineering": unsplash("photo-1555949963-ff9fe0c870eb"),
+  "fde-advanced-forward-deployed-engineering": unsplash("photo-1531482615713-2afd69097998"),
 };
 
 // A distinct pool for blog cover images so blog cards don't visually

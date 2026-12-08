@@ -3,6 +3,62 @@ import { stockImages } from "@/lib/data/images";
 
 export const newsPosts: NewsPost[] = [
   {
+    slug: "future-optima-launches-forward-deployed-engineering-fde-courses-kochi",
+    title: "Future Optima Launches Forward Deployed Engineering (FDE) Courses in Kochi — 6-Month Professional and 12-Month Advanced Programmes",
+    metaTitle: "Future Optima Launches FDE (Forward Deployed Engineering) Courses in Kochi | News",
+    metaDescription:
+      "Future Optima IT Solutions launches two Forward Deployed Engineering (FDE) programmes in Kochi, Kerala: a 6-month FDE Professional Course (₹75,000, introductory ₹69,000) and a 12-month FDE Advanced Course (₹1,30,000, introductory ₹1,25,000). New batch enrolling now.",
+    excerpt:
+      "Future Optima IT Solutions has launched two Forward Deployed Engineering (FDE) programmes in Kochi — a 6-month Professional Course and a 12-month Advanced Course — training engineers who can build, integrate and deploy AI-powered systems for real businesses. The first batch is now enrolling.",
+    publishedAt: "2026-12-08",
+    featured: true,
+    featuredLabel: "New Course Launch",
+    coverImage: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?q=80&w=1600&auto=format&fit=crop",
+    coverAlt: "Engineers writing code — Future Optima launches Forward Deployed Engineering (FDE) courses in Kochi, Kerala",
+    body: [
+      {
+        type: "p",
+        text: "Future Optima IT Solutions Pvt Ltd, Kochi, has launched two new Forward Deployed Engineering (FDE) programmes: the FDE – Professional Course (6 months) and the FDE – Advanced Course (12 months). The new batch is now enrolling at our Chembumukku, Kochi campus.",
+      },
+      {
+        type: "p",
+        text: "Forward Deployed Engineering is one of the fastest-growing roles in technology. A Forward Deployed Engineer goes beyond writing code — they sit at the intersection of software engineering, AI and real-world business problem solving. They understand a client's operational challenge, design a solution, build the software, integrate it with existing systems and deploy it into production. Future Optima's two FDE programmes are designed to build exactly this kind of engineer — not just someone who can prompt an AI tool, but someone who can architect, build and ship AI-powered systems that work in the real world.",
+      },
+      { type: "h2", text: "FDE – Professional Course (6 months)" },
+      {
+        type: "list",
+        items: [
+          "For graduates, final-year students and aspiring AI/software engineers; basic programming knowledge recommended",
+          "3 days a week, 2 hours per class, plus 2–3 hours of lab work weekly",
+          "Curriculum: programming foundations → React, Node.js, FastAPI and PostgreSQL → LLMs, embeddings and RAG → agentic AI with LangGraph, MCP, CrewAI and n8n → Docker, AWS, CI/CD and security → enterprise integrations and capstone",
+          "5 portfolio projects, including an AI-Powered CRM Application and a RAG-Based Enterprise Knowledge Assistant",
+          "Fee: ₹75,000 (regular ₹85,000) — introductory fee ₹69,000",
+        ],
+      },
+      { type: "h2", text: "FDE – Advanced Course (12 months)" },
+      {
+        type: "list",
+        items: [
+          "Future Optima's flagship engineering programme — all levels welcome, no prior programming required",
+          "3 days a week, 2 hours per class, plus 4–5 hours of lab work weekly and supervised lab sessions",
+          "Three phases: Foundations (months 1–4), AI mastery — agents, cloud, security (months 5–9), Deployment — real clients, real products (months 10–12)",
+          "5 portfolio projects, ending with a Multi-Tenant AI Product with Auth & Payments, plus a structured industry project",
+          "Fee: ₹1,30,000 (regular ₹1,50,000) — introductory fee ₹1,25,000",
+        ],
+      },
+      { type: "h2", text: "Career roles" },
+      {
+        type: "p",
+        text: "Both programmes prepare students for roles such as Forward Deployed Engineer, AI Engineer, Applied AI Engineer, AI Solutions Engineer, AI Integration Engineer, Agentic AI Engineer, AI Automation Engineer and LLM Engineer.",
+      },
+      { type: "h2", text: "How to enrol" },
+      {
+        type: "p",
+        text: "Call or WhatsApp 8891129333 to find out the next batch start date and book your seat, or send an enquiry from the FDE course pages on this website.",
+      },
+    ],
+  },
+  {
     slug: "mou-st-marys-college-thrissur-ai-it-industry-partnership",
     title: "Future Optima Signs MoU with St. Mary's College (Women's College), Thrissur — Industry–Academic Partnership for AI and IT Training",
     metaTitle: "MoU with St. Mary's College Thrissur — AI & IT Industry Partnership | Future Optima",
@@ -441,9 +497,9 @@ export function getNewsPostBySlug(slug: string) {
 }
 
 export const homepageNewsPopup = {
-  slug: "best-performer-award-students-october-2026",
-  label: "Latest News",
-  title: "Future Optima recognises Best Performer Students — October 2026 Award Ceremony",
-  image: "/images/news/best-performer-award-students-october-2026.jpeg",
-  imageAlt: "Future Optima IT Solutions Best Performer Student Recognition Ceremony October 2026",
+  slug: "future-optima-launches-forward-deployed-engineering-fde-courses-kochi",
+  label: "New Course Launch",
+  title: "Now enrolling: Forward Deployed Engineering (FDE) courses — 6-month and 12-month programmes in Kochi",
+  image: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?q=80&w=400&auto=format&fit=crop",
+  imageAlt: "Future Optima Forward Deployed Engineering (FDE) course launch, Kochi",
 };

@@ -8,13 +8,15 @@ import type { CourseCategory } from "@/types";
 export const metadata: Metadata = {
   title: "All Courses — Job-Oriented IT & AI Training in Kochi",
   description:
-    "Browse all Future Optima IT Solutions courses in Kochi, Kerala — AI Website Development, Python full-stack, MERN, Data Science with AI, AI Engineering, Cybersecurity, Agentic AI and our flagship 1-year Advanced Diploma. 100% placement support on every course.",
+    "Browse all Future Optima IT Solutions courses in Kochi, Kerala — new Forward Deployed Engineering (FDE) Professional and Advanced courses, AI Website Development, Python full-stack, MERN, Data Science with AI, AI Engineering, Cybersecurity, Agentic AI and our flagship 1-year Advanced Diploma. 100% placement support on every course.",
   alternates: { canonical: "/courses" },
 };
 
 const categories: CourseCategory[] = [
+  "Forward Deployed Engineering",
   "Full-Stack Development",
   "Data & AI",
+  "Cloud & DevOps",
   "Security & Testing",
   "Advanced Diploma",
 ];
@@ -44,7 +46,7 @@ export default function CoursesPage() {
       </section>
 
       <div className="border-b border-green-700 bg-green-700 py-3 text-center text-sm font-semibold text-white">
-        🎉 Limited-time offer — Flat ₹5,000 off on all courses below ₹75,000 &nbsp;·&nbsp; ₹10,000 off on the Advanced Diploma. Enrol now.
+        🎉 New: FDE courses launched with introductory fees from ₹69,000 &nbsp;·&nbsp; Flat ₹5,000 off on courses below ₹75,000 &nbsp;·&nbsp; ₹10,000 off on the Advanced Diploma. Enrol now.
       </div>
 
       {categories.map((category) => {

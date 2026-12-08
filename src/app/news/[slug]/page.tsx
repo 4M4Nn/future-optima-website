@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withoutBrandSuffix } from "@/lib/utils";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -22,7 +23,7 @@ export async function generateMetadata({
   if (!post) return {};
 
   return {
-    title: post.metaTitle,
+    title: withoutBrandSuffix(post.metaTitle),
     description: post.metaDescription,
     alternates: { canonical: `/news/${post.slug}` },
     openGraph: {

@@ -4,9 +4,12 @@ import { Button } from "@/components/ui/button";
 import Reveal from "@/components/motion/Reveal";
 import CourseCard from "@/components/courses/CourseCard";
 import { courses } from "@/lib/data/courses";
+import { fdeLaunch } from "@/lib/data/fde";
 
 export default function CoursesShowcase() {
-  const shown = courses.filter((c) => c.slug !== "advanced-diploma-ai-systems-engineering");
+  const shown = courses.filter(
+    (c) => c.slug !== "advanced-diploma-ai-systems-engineering" && !fdeLaunch.courseSlugs.includes(c.slug)
+  );
 
   return (
     <section className="py-16 sm:py-20">

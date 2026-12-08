@@ -2,6 +2,7 @@ import { courses } from "@/lib/data/courses";
 import { blogPosts } from "@/lib/data/blog";
 import { generalFaqs } from "@/lib/data/faqs";
 import { siteConfig } from "@/lib/data/site";
+import { formatInr } from "@/lib/utils";
 
 export const dynamic = "force-static";
 
@@ -12,7 +13,12 @@ export function GET() {
   const url = siteConfig.url;
 
   const courseLines = courses
-    .map((c) => `- [${c.name}](${url}/courses/${c.slug}): ${c.duration}, ${c.mode}. ${c.metaDescription}`)
+    .map((c) => {
+      const fee = c.feeDisplay
+        ? ` Fee: ${formatInr(c.feeDisplay.current)} (regular ${formatInr(c.feeDisplay.original)}, introductory ${formatInr(c.feeDisplay.introductory)}).`
+        : "";
+      return `- [${c.name}](${url}/courses/${c.slug}): ${c.duration}, ${c.mode}.${fee} ${c.metaDescription}`;
+    })
     .join("\n");
 
   const recentPosts = [...blogPosts]
@@ -34,7 +40,7 @@ export function GET() {
 - Phone: ${siteConfig.phones.map((p) => `+91 ${p}`).join(", ")}
 - Email: ${siteConfig.email}
 - Founded: ${siteConfig.foundingYear}
-- Every course is open to Plus Two (12th) students and graduates from any stream.
+- Almost every course is open to Plus Two (12th) students and graduates from any stream; the FDE – Professional Course is designed for graduates and final-year students with basic programming knowledge.
 
 ## Key pages
 

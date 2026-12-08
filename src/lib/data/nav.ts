@@ -7,6 +7,16 @@ export const mainNav: NavItem[] = [
     href: "/courses",
     children: [
       {
+        label: "NEW: FDE – Professional (6 Months)",
+        href: "/courses/fde-professional-forward-deployed-engineering",
+        description: "Forward Deployed Engineering fast track — ₹75,000",
+      },
+      {
+        label: "NEW: FDE – Advanced (12 Months)",
+        href: "/courses/fde-advanced-forward-deployed-engineering",
+        description: "Flagship FDE programme, beginners welcome — ₹1,30,000",
+      },
+      {
         label: "AI Website Development (2 Weeks)",
         href: "/courses/ai-website-development",
         description: "Build & launch real websites in hours, then freelance",
@@ -109,6 +119,8 @@ export const mainNav: NavItem[] = [
 
 export const footerNav = {
   courses: [
+    { label: "FDE – Professional (6 Months)", href: "/courses/fde-professional-forward-deployed-engineering" },
+    { label: "FDE – Advanced (12 Months)", href: "/courses/fde-advanced-forward-deployed-engineering" },
     { label: "AI Website Development (2 Weeks)", href: "/courses/ai-website-development" },
     { label: "Python Full-Stack with AI", href: "/courses/python-full-stack-with-ai" },
     { label: "MERN Stack with Agentic AI", href: "/courses/mern-stack-development" },

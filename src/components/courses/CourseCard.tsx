@@ -1,10 +1,11 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Clock, Cloud, Code2, ShieldCheck, ShieldQuestion, Sparkles } from "lucide-react";
+import { ArrowRight, Clock, Cloud, Code2, IndianRupee, Rocket, ShieldCheck, ShieldQuestion, Sparkles } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import WhatsAppQuickLink from "@/components/layout/WhatsAppQuickLink";
 import { courseImages } from "@/lib/data/images";
-import { getCourseOffer } from "@/lib/data/offers";
+import { fdeOffers, getCourseOffer } from "@/lib/data/offers";
+import { formatInr } from "@/lib/utils";
 import { cn } from "@/lib/utils";
 import type { Course, CourseCategory } from "@/types";
 
@@ -14,6 +15,7 @@ const categoryIcons: Record<CourseCategory, typeof Code2> = {
   "Security & Testing": ShieldQuestion,
   "Cloud & DevOps": Cloud,
   "Advanced Diploma": ShieldCheck,
+  "Forward Deployed Engineering": Rocket,
 };
 
 export default function CourseCard({ course, delayIndex = 0 }: { course: Course; delayIndex?: number }) {
@@ -52,7 +54,7 @@ export default function CourseCard({ course, delayIndex = 0 }: { course: Course;
       <div className="flex flex-1 flex-col p-5">
         {(() => { const o = getCourseOffer(course.slug); return (
           <div className="mb-3 -mx-5 -mt-5 flex items-center justify-center gap-1.5 bg-green-600 py-1.5 text-xs font-bold text-white">
-            🎉 {o.badgeText} This Month
+            🎉 {fdeOffers[course.slug] ? o.badgeText : `${o.badgeText} This Month`}
           </div>
         ); })()}
         <p className="line-clamp-2 text-sm text-muted-foreground">{course.tagline}</p>
@@ -62,6 +64,13 @@ export default function CourseCard({ course, delayIndex = 0 }: { course: Course;
             <Clock className="h-3.5 w-3.5 text-amber-500" />
             {course.duration}
           </span>
+          {course.feeDisplay ? (
+            <span className="flex items-center gap-1 rounded-full bg-green-50 px-2.5 py-1 text-xs font-semibold text-green-700">
+              <IndianRupee className="h-3.5 w-3.5" />
+              <span className="text-green-700/60 line-through">{formatInr(course.feeDisplay.original)}</span>
+              {formatInr(course.feeDisplay.current)}
+            </span>
+          ) : null}
           <span className="flex items-center gap-1.5 rounded-full bg-amber-100 px-2.5 py-1 text-xs font-semibold text-amber-700">
             <ShieldCheck className="h-3.5 w-3.5" />
             {course.placementLabel ?? "100% Placement Support"}

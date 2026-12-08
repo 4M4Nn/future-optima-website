@@ -13,7 +13,8 @@ export type CourseCategory =
   | "Data & AI"
   | "Security & Testing"
   | "Cloud & DevOps"
-  | "Advanced Diploma";
+  | "Advanced Diploma"
+  | "Forward Deployed Engineering";
 
 export interface Course {
   slug: string;
@@ -42,6 +43,14 @@ export interface Course {
   placementLabel?: string;
   /** Disclosed program fee, for courses with a published fixed price — used in Course schema `offers` */
   fee?: { amount: number; currency: string };
+  /** Published fee breakdown shown on the course page (INR) */
+  feeDisplay?: { original: number; current: number; introductory: number };
+  /** Class schedule, e.g. "3 days/week · 2 hrs/class" */
+  schedule?: string;
+  /** Portfolio projects students build and deploy */
+  projects?: string[];
+  /** "Choose this if you…" points */
+  idealFor?: string[];
 }
 
 

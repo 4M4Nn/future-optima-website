@@ -38,7 +38,7 @@ export default function Navbar() {
         </Link>
 
         <nav className="hidden items-center gap-1 lg:flex">
-          {mainNav.map((item) =>
+          {mainNav.map((item, index) =>
             item.children ? (
               <div key={item.label} className="group relative">
                 <button
@@ -51,8 +51,10 @@ export default function Navbar() {
                 </button>
                 <div
                   className={cn(
-                    "invisible absolute left-0 top-full z-20 max-h-[75vh] translate-y-2 overflow-y-auto rounded-xl border border-border-soft bg-white p-3 opacity-0 shadow-xl transition-all duration-150 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100",
-                    item.children.length > 8 ? "w-[36rem]" : "w-80"
+                    "invisible absolute top-full z-20 max-h-[75vh] translate-y-2 overflow-y-auto rounded-xl border border-border-soft bg-white p-3 opacity-0 shadow-xl transition-all duration-150 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100",
+                    item.children.length > 8 ? "w-[36rem]" : "w-80",
+                    // Wide menus near the right edge open leftwards so they don't overflow the page
+                    index >= mainNav.length - 2 ? "right-0" : "left-0"
                   )}
                 >
                   <ul className={cn("grid gap-1", item.children.length > 8 && "sm:grid-cols-2")}>

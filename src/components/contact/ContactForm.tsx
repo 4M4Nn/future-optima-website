@@ -30,8 +30,8 @@ const initialState: FormState = {
   message: "",
 };
 
-export default function ContactForm() {
-  const [form, setForm] = useState<FormState>(initialState);
+export default function ContactForm({ defaultCourse = "" }: { defaultCourse?: string }) {
+  const [form, setForm] = useState<FormState>({ ...initialState, course: defaultCourse });
   const [errors, setErrors] = useState<FormErrors>({});
   const [submitted, setSubmitted] = useState(false);
 

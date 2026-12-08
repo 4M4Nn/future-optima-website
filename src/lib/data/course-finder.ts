@@ -43,6 +43,18 @@ export interface CourseFinderProfile {
 
 export const courseFinderProfiles: CourseFinderProfile[] = [
   {
+    slug: "fde-professional-forward-deployed-engineering",
+    tags: ["coding", "ai", "business"],
+    codingLevel: "heavy",
+    whyGood: "A 6-month fast track to becoming a Forward Deployed Engineer — full-stack, RAG, agents and production deployment, with 5 deployed projects. Best if you already know some programming.",
+  },
+  {
+    slug: "fde-advanced-forward-deployed-engineering",
+    tags: ["coding", "ai", "business"],
+    codingLevel: "heavy",
+    whyGood: "Our 12-month FDE flagship — starts from zero programming and takes you to shipping enterprise AI products for real clients.",
+  },
+  {
     slug: "python-full-stack-with-ai",
     tags: ["coding", "ai"],
     codingLevel: "heavy",

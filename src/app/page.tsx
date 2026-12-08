@@ -4,6 +4,7 @@ import USPBand from "@/components/sections/USPBand";
 import CoursesShowcase from "@/components/sections/CoursesShowcase";
 import InternshipSpotlight from "@/components/sections/InternshipSpotlight";
 import DiplomaSpotlight from "@/components/sections/DiplomaSpotlight";
+import FDESpotlight from "@/components/sections/FDESpotlight";
 import PlacementNoticeStrip from "@/components/sections/PlacementNoticeStrip";
 import TrainingPillars from "@/components/sections/TrainingPillars";
 import VirtualOfficeCTA from "@/components/sections/VirtualOfficeCTA";
@@ -20,8 +21,11 @@ import { siteConfig } from "@/lib/data/site";
 export const metadata: Metadata = {
   title: "Best IT & AI Training Institute in Kochi, Kerala | 90%+ Placement",
   description:
-    "Future Optima IT Solutions — Best AI, cloud computing, DevOps, full-stack, data science and cybersecurity training institute in Kochi, Kerala. 1000+ placements, 200+ hiring partners, pay after placement. Courses open to Plus Two students and graduates from any background.",
+    "Future Optima IT Solutions — new Forward Deployed Engineering (FDE) courses, plus the best AI, cloud computing, DevOps, full-stack, data science and cybersecurity training institute in Kochi, Kerala. 1000+ placements, 200+ hiring partners, pay after placement. Courses open to Plus Two students and graduates from any background.",
   keywords: [
+    "FDE course Kochi",
+    "forward deployed engineering course Kerala",
+    "forward deployed engineer course India",
     "best IT institute Kochi Kerala",
     "best AI institute Kochi 2026",
     "AI course Kochi Kerala 2026",
@@ -51,6 +55,7 @@ export default function Home() {
     <>
       <Hero />
       <PlacementNoticeStrip />
+      <FDESpotlight />
       <InternshipSpotlight />
       <TrainingPillars />
       <USPBand />
