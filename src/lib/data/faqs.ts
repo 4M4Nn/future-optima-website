@@ -511,4 +511,29 @@ export const generalFaqs: FaqItem[] = [
     answer:
       "One page, with two or three real projects placed above education, each showing what it does, the tech stack, what you personally built and a live or GitHub link. Add a short summary naming the role you want, a skills list limited to things you can be questioned on, your certifications, and links to GitHub and LinkedIn.",
   },
+  {
+    question: "What is MCP (Model Context Protocol) in AI?",
+    answer:
+      "MCP is an open standard that gives AI applications one common way to connect to outside tools and data, such as databases, files, business apps and APIs. A system is exposed once as an MCP server and any MCP-compatible AI app can use it, which is why MCP has become central to building AI agents. Future Optima teaches MCP in both FDE courses and the Advanced Diploma in AI Systems Engineering.",
+  },
+  {
+    question: "What will I learn in the FDE Professional Course each month?",
+    answer:
+      "Month 1: programming foundations (Python, JavaScript, TypeScript, Git, SQL). Month 2: full-stack development (React, Node.js, FastAPI, PostgreSQL). Month 3: AI engineering (LLMs, prompt engineering, embeddings, RAG). Month 4: agentic AI and automation (LangGraph, MCP, CrewAI, n8n). Month 5: cloud and production (Docker, AWS, CI/CD, security, monitoring). Month 6: enterprise integrations, client engineering and a capstone with a final live deployment.",
+  },
+  {
+    question: "Should I choose the FDE Advanced Course or the Advanced Diploma in AI Systems Engineering?",
+    answer:
+      "Both are 12-month programmes open to beginners and Plus Two students. Choose FDE Advanced (classroom in Kochi) if you want to build and deploy full AI systems for clients, with deeper cloud, Kubernetes and production work. Choose the Advanced Diploma if you want a broader AI base including machine learning, Claude and AI coding tools, and ERP/CRM with AI, or if you need a live online option.",
+  },
+  {
+    question: "Are the FDE courses available online?",
+    answer:
+      "Not currently. The FDE – Professional (6 months) and FDE – Advanced (12 months) courses run as classroom batches at our Kochi centre, 3 days a week with 2-hour classes. Most of our other courses, including the Advanced Diploma in AI Systems Engineering, also run live online batches.",
+  },
+  {
+    question: "Can students from Thiruvananthapuram or Kollam join Future Optima courses?",
+    answer:
+      "Yes. Students from Thiruvananthapuram, Kollam and the rest of south Kerala usually join our live online batches, which have the same curriculum, mentors and placement support as the Kochi classroom. AI Robotics & Edge AI and the two FDE courses are classroom-only in Kochi.",
+  },
 ];
