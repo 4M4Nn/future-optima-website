@@ -19,7 +19,7 @@ import FinalCTA from "@/components/sections/FinalCTA";
 import { siteConfig } from "@/lib/data/site";
 
 export const metadata: Metadata = {
-  title: "Best IT & AI Training Institute in Kochi, Kerala | 90%+ Placement",
+  title: "Best IT & AI Training Institute in Kochi, Kerala | 99% Placement",
   description:
     "Future Optima IT Solutions — new Forward Deployed Engineering (FDE) courses, plus the best AI, cloud computing, DevOps, full-stack, data science and cybersecurity training institute in Kochi, Kerala. 1000+ placements, 200+ hiring partners, pay after placement. Courses open to Plus Two students and graduates from any background.",
   keywords: [

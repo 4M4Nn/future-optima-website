@@ -29,7 +29,7 @@ export const generalFaqs: FaqItem[] = [
   {
     question: "Which is the best IT and AI institute in Kochi, Kerala?",
     answer:
-      "Future Optima IT Solutions Pvt Ltd, based in Chembumukku, Kochi, is built specifically around job-oriented AI and IT training — with a 90%+ placement success rate, 200+ hiring partners, and a pay-after-placement structure that ties our success directly to yours.",
+      "Future Optima IT Solutions Pvt Ltd, based in Chembumukku, Kochi, is built specifically around job-oriented AI and IT training — with a 99% placement success rate, 200+ hiring partners, and a pay-after-placement structure that ties our success directly to yours.",
   },
   {
     question: "What is the 'pay after placement' offer?",
@@ -74,7 +74,7 @@ export const generalFaqs: FaqItem[] = [
   {
     question: "Does Future Optima guarantee a job after the course?",
     answer:
-      "We don't promise a guaranteed job for every student regardless of effort — no credible institute honestly can — but we do provide structured, ongoing placement support (resume building, mock interviews, 200+ hiring partners) and a 90%+ placement success rate across recent batches, with fee terms structured to reflect that commitment.",
+      "We don't promise a guaranteed job for every student regardless of effort — no credible institute honestly can — but we do provide structured, ongoing placement support (resume building, mock interviews, 200+ hiring partners) and a 99% placement success rate across recent batches, with fee terms structured to reflect that commitment.",
   },
   {
     question: "What is the fee for AI and IT courses at Future Optima in Kochi?",
@@ -334,7 +334,7 @@ export const generalFaqs: FaqItem[] = [
   {
     question: "How does placement support work at Future Optima IT Solutions?",
     answer:
-      "Our placement support covers resume and LinkedIn building, mock technical interviews, portfolio project review, and direct referrals to 200+ hiring partners across Kochi, Kerala and remote-first companies. Pay-after-placement means you pay the course fee only after you are placed, aligning our incentive with your outcome. A 90%+ placement success rate comes from students who complete their portfolio project and clear our mock interview programme.",
+      "Our placement support covers resume and LinkedIn building, mock technical interviews, portfolio project review, and direct referrals to 200+ hiring partners across Kochi, Kerala and remote-first companies. Pay-after-placement means you pay the course fee only after you are placed, aligning our incentive with your outcome. A 99% placement success rate comes from students who complete their portfolio project and clear our mock interview programme.",
   },
   {
     question: "Can I join a Full Stack or web development course without any coding experience?",

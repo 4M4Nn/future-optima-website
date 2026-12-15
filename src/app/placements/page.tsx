@@ -11,7 +11,7 @@ import { placementRecords } from "@/lib/data/placements";
 export const metadata: Metadata = {
   title: "Placements — 1000+ Students Placed | Future Optima IT Solutions",
   description:
-    "Future Optima IT Solutions has placed 1000+ students with 200+ hiring partners and a 90%+ placement success rate. See real placement records, roles and companies.",
+    "Future Optima IT Solutions has placed 1000+ students with 200+ hiring partners and a 99% placement success rate. See real placement records, roles and companies.",
   alternates: { canonical: "/placements" },
 };
 
@@ -26,7 +26,7 @@ export default function PlacementsPage() {
               <span className="text-gradient-amber">Themselves</span>
             </h1>
             <p className="mx-auto mt-4 max-w-2xl text-white/70">
-              1000+ successful placements, 200+ hiring partners, and a 90%+ placement success
+              1000+ successful placements, 200+ hiring partners, and a 99% placement success
               rate &mdash; built on real training, not just a promise.
             </p>
           </Reveal>

@@ -1745,7 +1745,7 @@ export const blogPosts: BlogPost[] = [
     ],
     faqs: [
       { question: "Which IT course is best in Kerala in December 2026?", answer: "For the highest salary: AI Engineering & Automation or Agentic AI Development (6-4 months). For the broadest path: Advanced Diploma in AI Systems Engineering (1 year). For fastest employment: Python Full-Stack with AI (6 months) or AI-Powered Data Analytics (6 months). For cybersecurity: Red Team & SOC Analyst (5 months). For cloud: Cloud Computing & DevOps with AI (6 months). All are at Future Optima, Kochi — open to Plus Two students and all graduates." },
-      { question: "Which IT course has the best placement in Kochi?", answer: "Future Optima's AI Engineering & Automation and Python Full-Stack with AI courses consistently have the strongest placement rates — 90%+ across batches, with direct referrals to 200+ hiring partners. The key factor is project portfolio quality, not the course title: students who complete their AI Lab projects and go through mock interview preparation are placed significantly faster." },
+      { question: "Which IT course has the best placement in Kochi?", answer: "Future Optima's AI Engineering & Automation and Python Full-Stack with AI courses consistently have the strongest placement rates — 99% across batches, with direct referrals to 200+ hiring partners. The key factor is project portfolio quality, not the course title: students who complete their AI Lab projects and go through mock interview preparation are placed significantly faster." },
       { question: "What is the best IT course for a girl student in Kerala in 2026?", answer: "Any course at Future Optima is fully open to women students. The strongest paths for women students in Kerala in 2026: AI Engineering & Automation for the highest salary ceiling; Python Full-Stack with AI for the broadest opportunities; Data Science with AI for data-oriented roles; AI-Powered Data Analytics for the fastest entry from a business background. Following the MoU with St. Mary's College Thrissur, women students from that college can also access training through the college partnership." },
     ],
   },
@@ -2134,7 +2134,7 @@ export const blogPosts: BlogPost[] = [
       { type: "h2", text: "Why this changes placement outcomes" },
       {
         type: "p",
-        text: "Future Optima's 90%+ placement rate is not an accident. The direct cause is project depth. A recruiter reviewing two candidates — one with a certificate and one with a live, deployed project they built over 4-6 months with real feedback — will interview the second candidate and often skip the first entirely. Project experience is the credential that actually moves the hiring decision.",
+        text: "Future Optima's 99% placement rate is not an accident. The direct cause is project depth. A recruiter reviewing two candidates — one with a certificate and one with a live, deployed project they built over 4-6 months with real feedback — will interview the second candidate and often skip the first entirely. Project experience is the credential that actually moves the hiring decision.",
       },
       { type: "h2", text: "What courses include live project training in Kochi" },
       {
@@ -2212,7 +2212,7 @@ export const blogPosts: BlogPost[] = [
           "AI Lab where students build production AI agents, full-stack apps, automation systems and cloud deployments",
           "200+ hiring partners across Kochi, Kerala and remote-first companies",
           "Pay-after-placement: up to ₹15,000 of the course fee due only after you are placed",
-          "90%+ placement success rate across batches",
+          "99% placement success rate across batches",
           "Industry mentor review on all project work",
           "Courses open to Plus Two students and graduates from any background — no prior experience required",
         ],
@@ -2434,7 +2434,7 @@ export const blogPosts: BlogPost[] = [
     faqs: [
       { question: "Can a fresher get an IT job in India without work experience in 2026?", answer: "Yes — if they have a strong project portfolio. Employers in India's IT sector in 2026 are explicitly looking for deployed, reviewable projects as a substitute for work experience. A well-built full-stack application, an AI integration, or an automation workflow on a public GitHub is a more effective interview credential than a certificate from a course without project output. Future Optima's AI Lab project training produces exactly this kind of portfolio." },
       { question: "How do I get a software job after 12th in Kerala?", answer: "After 12th in Kerala, the fastest path to a software job is: (1) join a placement-focused IT training programme that includes live project work and industry mentors — 4-12 months; (2) build and deploy real projects during the course; (3) work with the placement cell to present your portfolio to hiring partners. Future Optima's courses are open to Plus Two students from any stream and are built around this exact path." },
-      { question: "What is the best way to get a job in IT in Kochi as a fresher?", answer: "Build real, deployed projects and work with a training institute that has established hiring-partner relationships in Kochi. The specific steps: join Future Optima's AI Lab-based training, build and deploy 2-3 real projects, go through mock interview preparation, and get referred directly to hiring partners. Future Optima's placement cell works this way and achieves a 90%+ placement rate across its batches." },
+      { question: "What is the best way to get a job in IT in Kochi as a fresher?", answer: "Build real, deployed projects and work with a training institute that has established hiring-partner relationships in Kochi. The specific steps: join Future Optima's AI Lab-based training, build and deploy 2-3 real projects, go through mock interview preparation, and get referred directly to hiring partners. Future Optima's placement cell works this way and achieves a 99% placement rate across its batches." },
     ],
   },
   {
@@ -8620,7 +8620,7 @@ export const blogPosts: BlogPost[] = [
       { type: "h2", text: "What you need to do" },
       {
         type: "p",
-        text: "Our 90%+ placement success rate comes from students who complete the portfolio project, show up to mock interview sessions and act on feedback. Placement support cannot substitute for preparation — it amplifies it.",
+        text: "Our 99% placement success rate comes from students who complete the portfolio project, show up to mock interview sessions and act on feedback. Placement support cannot substitute for preparation — it amplifies it.",
       },
       {
         type: "list",
@@ -8645,7 +8645,7 @@ export const blogPosts: BlogPost[] = [
     faqs: [
       { question: "Is the placement guarantee real at Future Optima?", answer: "We offer a pay-after-placement model on eligible courses — you pay only after you are placed. Placement support includes resume building, mock interviews, portfolio review and referrals to 200+ hiring partners." },
       { question: "How many companies does Future Optima have as hiring partners?", answer: "We work with 200+ hiring partners across Kochi, Kerala, Bangalore and remote-first companies, covering roles in full-stack development, AI engineering, data science, cybersecurity, analytics and more." },
-      { question: "What is the placement success rate at Future Optima?", answer: "Our placement success rate is 90%+ for students who complete their portfolio project and clear our mock interview programme. Placement timelines vary but most students get placed within 1–3 months of completing the course." },
+      { question: "What is the placement success rate at Future Optima?", answer: "Our placement success rate is 99% for students who complete their portfolio project and clear our mock interview programme. Placement timelines vary but most students get placed within 1–3 months of completing the course." },
     ],
   },
   {

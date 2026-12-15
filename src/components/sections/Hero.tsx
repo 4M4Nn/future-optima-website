@@ -144,8 +144,8 @@ export default function Hero() {
                 <p className="mt-3 text-sm leading-relaxed text-white/70 sm:text-base">
                   Future Optima IT Solutions Pvt Ltd is Chembumukku, Kochi&apos;s leading AI and
                   IT training institute — built for real careers, not just certificates. Every
-                  course blends hands-on AI integration, industry-mentored projects and dedicated
-                  placement support, backed by a 90%+ placement success rate and 200+ hiring
+                  course blends hands-on AI integration, industry-mentored projects and 100%
+                  placement support, backed by a 99% placement success rate and 200+ hiring
                   partners across Kerala. Whether you&apos;re starting fresh or upskilling from a
                   non-technical background, our Central Government and State Government
                   affiliated, NACTET-certified programs are built to get you job-ready — fast.

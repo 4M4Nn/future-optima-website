@@ -8,7 +8,7 @@ export const siteConfig = {
   tagline: "Best IT & AI Institute in Kochi, Kerala",
   foundingYear: 2023,
   description:
-    "Future Optima IT Solutions Pvt Ltd is a premium AI & IT training institute in Chembumukku, Kochi, Kerala, offering job-oriented courses in Python full-stack development, MERN stack, data science with AI, AI engineering, cloud computing, DevOps, cybersecurity and more — with 1000+ placements, 90%+ placement success and pay-after-placement fee support.",
+    "Future Optima IT Solutions Pvt Ltd is a premium AI & IT training institute in Chembumukku, Kochi, Kerala, offering job-oriented courses in Python full-stack development, MERN stack, data science with AI, AI engineering, cloud computing, DevOps, cybersecurity and more — with 1000+ placements, 99% placement success and pay-after-placement fee support.",
   phones: ["8891129333", "8891129111", "8891129222"],
   primaryPhone: "8891129333",
   whatsapp: "918891129333",
@@ -33,7 +33,7 @@ export const siteConfig = {
 export const heroStats: StatItem[] = [
   { label: "Successful Placements", value: "1000", suffix: "+" },
   { label: "Hiring Partners", value: "200", suffix: "+" },
-  { label: "Placement Success Rate", value: "90", suffix: "%+" },
+  { label: "Placement Success Rate", value: "99", suffix: "%" },
   { label: "Starting Salary (avg.)", value: "6.5", suffix: " LPA" },
 ];
 
@@ -89,7 +89,7 @@ export const usps: { title: string; description: string }[] = [
       "Pay the majority of your course fee upfront — up to ₹15,000 is only due after you're placed in a job through us.",
   },
   {
-    title: "90%+ Placement Success Rate",
+    title: "99% Placement Success Rate",
     description:
       "Dedicated placement cell with 200+ hiring partners actively recruiting from every batch.",
   },
