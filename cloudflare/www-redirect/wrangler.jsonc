@@ -1,0 +1,8 @@
+{
+  "name": "future-optima-www-redirect",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "routes": [
+    { "pattern": "www.futureoptimaitsolutions.com", "custom_domain": true }
+  ]
+}
