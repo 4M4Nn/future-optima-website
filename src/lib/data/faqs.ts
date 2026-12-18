@@ -536,4 +536,29 @@ export const generalFaqs: FaqItem[] = [
     answer:
       "Yes. Students from Thiruvananthapuram, Kollam and the rest of south Kerala usually join our live online batches, which have the same curriculum, mentors and placement support as the Kochi classroom. AI Robotics & Edge AI and the two FDE courses are classroom-only in Kochi.",
   },
+  {
+    question: "What is LangGraph and why do AI engineers use it?",
+    answer:
+      "LangGraph is an open-source framework for building AI agents as graphs of steps (nodes) with shared state, branching and loops. It gives engineers control over what an agent does next, what it remembers and when a human must approve an action, which makes agents reliable enough for real businesses. Future Optima teaches LangGraph in both FDE courses.",
+  },
+  {
+    question: "What is n8n and is it worth learning?",
+    answer:
+      "n8n is a workflow automation tool that connects apps, data and AI models: a trigger such as a form or email starts a chain of steps that can call an AI model, update a CRM and send notifications. It is widely used for AI automation in companies and is a practical skill for AI automation and Forward Deployed Engineer roles. It is taught in both FDE courses at Future Optima.",
+  },
+  {
+    question: "What is a vector database used for in AI?",
+    answer:
+      "A vector database stores embeddings (numbers that represent meaning) and finds the content closest in meaning to a question. It powers RAG systems, where an AI assistant answers from a company's own documents. Vector databases are covered in Future Optima's FDE, AI Engineering & Automation, Agentic AI and Advanced Diploma courses.",
+  },
+  {
+    question: "Which course should I start in January 2027?",
+    answer:
+      "Decide how much time you can give, match the course to your background and pick the job you want first. Beginners and Plus Two students who can commit a year usually choose the Advanced Diploma in AI Systems Engineering or FDE – Advanced; graduates who want a job within the year usually choose a 6-month track such as Python Full-Stack with AI, Data Science with AI, AI-Powered Data Analytics or FDE – Professional. Call 8891129333 for the next batch dates.",
+  },
+  {
+    question: "Can students from Idukki, Pathanamthitta or Muvattupuzha join Future Optima?",
+    answer:
+      "Yes. Students from east Ernakulam towns like Muvattupuzha, Perumbavoor and Kothamangalam often attend classroom batches in Kochi, while students from Idukki and Pathanamthitta usually join live online batches with the same curriculum, mentors and placement support.",
+  },
 ];
